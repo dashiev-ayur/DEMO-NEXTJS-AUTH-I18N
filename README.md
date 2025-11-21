@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+#Тестовое задание для Next.js разработчика
 
-## Getting Started
+##1. Общие требования
 
-First, run the development server:
+Использовать Next.js (App Router).
+Использовать bun
+Общий хедер должен отображаться на всех страницах.
+Реализовать i18next для переводов (минимум ru и en).
+Адаптивность.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+##2. Авторизация
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Авторизация может быть захардкожена
+После успешного входа состояние авторизации должно
+сохраняться при обновлении страницы и при следующем
+посещении сайта.
+Вход на страницу /about должен быть доступен только
+авторизованным пользователям.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+##3. Страница “О проекте”
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Должна отображать любое демо-описание проекта.
+Достаточно 2-3 блока
 
-## Learn More
+##4. Главная страница
 
-To learn more about Next.js, take a look at the following resources:
+Должна отображать любое демо-описание проекта.
+Достаточно 2-3 блока
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+##5. Хедер
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Общий для всех страниц, должен содержать:
+1. Home
+2. About
+3. Login / Logout (в зависимости от авторизации)
+4. переключатель языка i18next
+отображение авторизованного email (если пользователь
+вошёл)
 
-## Deploy on Vercel
+##6. Сдача задания:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Ссылка на GitHub открытого репозитория
+В README.md можно написать улучшения

@@ -1,0 +1,35 @@
+{
+    "header": {
+        "title": "Test task for Next.js developer",
+        "menu": {
+            "home": "Home",
+            "about": "About",
+            "lk": "Account",
+            "login": "Login",
+            "logout": "Logout"
+        }
+    },
+    "widget": {
+        "loginBlock": {
+            "title": "Authorization"
+        },
+        "private": {
+            "title": "Need authorize !"
+        }
+    },
+    "features": {
+        "loginForm": {
+            "title": "Login",
+            "loginPlaceholder": "Login",
+            "passwordPlaceholder": "Password",
+            "description": "Please enter your login and password to login.",
+            "demoLogin": "Login: \"test\" or any other login, Password: \"123456\"",
+            
+            "loginError": "Login is required and must be at least 4 characters and contain only Latin letters and numbers",
+            "passwordError": "Password is required and must be at least 5 characters"
+        },
+        "logoutButton": {
+            "title": "Logout"
+        }
+    }
+}
